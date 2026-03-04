@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1F2937;
+}/*centers the content or container*/
+
+.container {/*pushes the content to the left*/
+  max-width: 896px;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;/*the elements only take as much space as they need n shift to the left side not strecth by def is align-items:stretch we can change to flexstart flexend n center*/
+}
+
+.maintitle{
+    margin:0;
+    font-family: "Karla", sans-serif;
+    font-weight: 800;
+    font-size: 64px;
+    width:589px;
+    
+}
+
+#whiteText{
+    color: white;
+}
+
+#whiteText span{
+    display: block;
+    color: #46E593;
+}
+
+#subtitle{
+    margin: 0;
+    font-family:  "Inter", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    width:678px;
+    color:#AAAAAA;
+    margin-top: 11px;
+}
+
+button{
+    border:0px;
+    height: 80px;
+    width:413px;
+    font-family:"Inter", sans-serif ;
+    font-size: 36px;
+    border-radius:20px ;
+    background-color: #46E593;
+    color:white;
+    margin-top: 102px;
+    margin-bottom: 80px;
+    transition: transform 0.2s ease-in-out,
+                background-color 0.2s ease-in-out; /*im making sure tht the transform scale property taes 0.2s to take place ease in to make it smooth*/
+
+
+}
+button:hover{
+    background-color: #218a54;
+    transform: scale(1.02,1.02);/*on hovering the button size inc by 1.02*/
+    cursor: pointer;
+}
+button:active{
+    transform: scale(0.98,0.98);/*after clicing the button it gets smaller*/
+}
+
+
+#line {
+    height: 1px;
+    width: 100%;/*itll take up the whole container width*/
+    background-color: white;
+    margin-bottom: 57px; 
+}
+
+.passBox{
+    display: flex;
+    flex-direction: row;
+    gap:25px;
+    margin-top: 0px;
+}
+
+#passBox1,#passBox2{
+    width: 435px;
+    height: 80px;
+    background-color: #273549;
+    border-radius: 6px;
+    color:#46E593;
+    font-family:"Inter", sans-serif;
+    font-size: 32px;
+    display: flex;
+    align-items: center;      /* vertical center */
+    justify-content: center;  /* horizontal center */
+
+}
+
+
+
+
